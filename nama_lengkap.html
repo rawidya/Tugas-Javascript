@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+        
+<script>
+    //soal 1 nama lengkap
+ let namaLengkap = "Parama widyadhana";
+    let usia = 16;
+    let statusPelajar = true;
+
+    console.log("=== Data Siswa ===");
+    console.log("Nama Lengkap: " + namaLengkap);
+    console.log("Usia: " + usia + " tahun");
+    console.log("Status Pelajar: " + statusPelajar);
+//soal 2 Nilai akhir
+let nilaiTugas = 100;
+let nilaiUTS = 96;
+let nilaiUAS = 90;
+
+let nilaiAkhir = (nilaiTugas * 0.3) + (nilaiUTS * 0.3) + (nilaiUAS * 0.4);
+
+console.log("Nilai Tugas:", nilaiTugas);
+console.log("Nilai UTS:", nilaiUTS);
+console.log("Nilai UAS:", nilaiUAS);
+console.log("Nilai Akhir:", nilaiAkhir);
+
+
+//soal 3 remedial
+let nilaiRemedial = 0;
+if (nilaiAkhir >= 75) {
+console.log("lulus");
+} else {
+    console.log("remedial");
+    nilaiRemedial = 75 - nilaiAkhir;
+}
+ 
+</script>
+
+
+</body>
+</html>
